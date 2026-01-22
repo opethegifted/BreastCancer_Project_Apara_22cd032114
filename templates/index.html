@@ -1,0 +1,50 @@
+<!-- templates/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Wine Cultivar Predictor</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; padding: 50px; background: #f8f8f8; }
+        input[type="number"] { padding: 5px; width: 80px; margin: 5px; }
+        input[type="submit"] { padding: 10px 20px; margin-top: 20px; }
+        .result { margin-top: 30px; font-size: 20px; font-weight: bold; color: green; }
+    </style>
+</head>
+<body>
+    <h1>Wine Cultivar Origin Prediction</h1>
+    <form method="post">
+        <div>
+            <label>Alcohol:</label>
+            <input type="number" step="any" name="alcohol" required>
+        </div>
+        <div>
+            <label>Malic Acid:</label>
+            <input type="number" step="any" name="malic_acid" required>
+        </div>
+        <div>
+            <label>Ash:</label>
+            <input type="number" step="any" name="ash" required>
+        </div>
+        <div>
+            <label>Alcalinity of Ash:</label>
+            <input type="number" step="any" name="alcalinity_of_ash" required>
+        </div>
+        <div>
+            <label>Magnesium:</label>
+            <input type="number" step="any" name="magnesium" required>
+        </div>
+        <div>
+            <label>Total Phenols:</label>
+            <input type="number" step="any" name="total_phenols" required>
+        </div>
+        <input type="submit" value="Predict Cultivar">
+    </form>
+
+    {% if prediction %}
+    <div class="result">
+        Prediction: {{ prediction }}
+    </div>
+    {% endif %}
+</body>
+</html>

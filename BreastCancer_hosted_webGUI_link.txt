@@ -1,0 +1,6 @@
+Name: Apara Opeyemi
+Matric Number: 22cd032114
+Machine Learning Algorithm Used: Logistic Regression
+Model Persistence Method Used: Joblib
+Live URL: https://your-render-link-here
+GitHub Repository Link: https://github.com/yourusername/BreastCancer_Project_Apara_22cd032114
